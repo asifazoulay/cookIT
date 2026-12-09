@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#FF7043</color>
+    <color name="primary_dark">#E64A19</color>
+    <color name="primary_light">#FFE0D2</color>
+    <color name="background">#FFF8F0</color>
+    <color name="card">#FFFFFF</color>
+    <color name="text_main">#2D2A26</color>
+    <color name="text_sub">#7A746C</color>
+    <color name="heart">#E53935</color>
+</resources>

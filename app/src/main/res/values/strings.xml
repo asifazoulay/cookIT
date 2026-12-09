@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">cookIT_P</string>
+    <string name="tab_home">בית ו-AI</string>
+    <string name="tab_search">חיפוש</string>
+    <string name="tab_my">המתכונים שלי</string>
+    <string name="tab_profile">פרופיל</string>
+    <string name="notif_channel_name">תזכורות מטבח</string>
+    <string name="notif_daily_title">רעב למאנץ\' לילי?</string>
+    <string name="notif_daily_text">בוא לבדוק מה אפשר להכין מהמקרר</string>
+    <string name="notif_timer_title">הטיימר הסתיים!</string>
+</resources>
